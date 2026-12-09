@@ -1,68 +1,68 @@
 #1
-# try:
-#     a = float(input("a: "))
-#     b = float(input("b: "))
-# except ValueError:
-#     print("введіть числа")
-# else:
-#     operation = input("операція: ")
-#
-#     try:
-#         if operation == "+":
-#             result = a + b
-#         elif operation == "-":
-#             result = a - b
-#         elif operation == "*":
-#             result = a * b
-#         elif operation == "/":
-#             result = a / b
-#         else:
-#             print("невідома операція")
-#     except ZeroDivisionError:
-#         print("на нуль ділити не можна")
-#     else:
-#         if operation in ("+", "-", "*", "/"):
-#             print("результат:", result)
+try:
+    a = float(input("a: "))
+    b = float(input("b: "))
+except ValueError:
+    print("введіть числа")
+else:
+    operation = input("операція: ")
+
+    try:
+        if operation == "+":
+            result = a + b
+        elif operation == "-":
+            result = a - b
+        elif operation == "*":
+            result = a * b
+        elif operation == "/":
+            result = a / b
+        else:
+            print("невідома операція")
+    except ZeroDivisionError:
+        print("на нуль ділити не можна")
+    else:
+        if operation in ("+", "-", "*", "/"):
+            print("результат:", result)
 
 #2
-# while True:
-#     try:
-#         grade = int(input("оцінка: "))
-#     except ValueError:
-#         print("Помилка: потрібно ввести ціле число")
-#         continue
-#
-#     try:
-#         if not 1 <= grade <= 12:
-#             raise ValueError("Помилка: оцінка повинна бути від 1 до 12")
-#     except ValueError as error:
-#         print(error)
-#     else:
-#         print("Прийнято:", grade)
-#         break
+while True:
+    try:
+        grade = int(input("оцінка: "))
+    except ValueError:
+        print("Помилка: потрібно ввести ціле число")
+        continue
+
+    try:
+        if not 1 <= grade <= 12:
+            raise ValueError("Помилка: оцінка повинна бути від 1 до 12")
+    except ValueError as error:
+        print(error)
+    else:
+        print("Прийнято:", grade)
+        break
 
 #3
-# students = ["Аня", "Назар", "Іван"]
-# grades = {"математика": 11, "інформатика": 12, "історія": 10}
-# choice = input("1 - учень, 2 - предмет: ").strip()
-#
-# if choice == "1":
-#     try:
-#         index = int(input("індекс: "))
-#         print(students[index])
-#     except ValueError:
-#         print("індекс має бути цілим числом")
-#     except IndexError:
-#         print("Помилка: учня з таким індексом немає.")
-# elif choice == "2":
-#     subject = input("предмет: ").strip().lower()
-#
-#     try:
-#         print("оцінка:", grades[subject])
-#     except KeyError:
-#         print("предмет не знайдено")
-# else:
-#     print("невідомий пункт меню")
+students = ["Аня", "Назар", "Іван"]
+grades = {"математика": 11, "інформатика": 12, "історія": 10}
+choice = input("1 - учень, 2 - предмет: ").strip()
+
+if choice == "1":
+    try:
+        index = int(input("індекс: "))
+        print(students[index])
+    except ValueError:
+        print("індекс має бути цілим числом")
+    except IndexError:
+        print("Помилка: учня з таким індексом немає.")
+elif choice == "2":
+    subject = input("предмет: ").strip().lower()
+
+    try:
+        print("оцінка:", grades[subject])
+    except KeyError:
+        print("предмет не знайдено")
+else:
+    print("невідомий пункт меню")
 
 #4
 from operator import itemgetter
